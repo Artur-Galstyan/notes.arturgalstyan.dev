@@ -52,4 +52,4 @@ By the way, here is my beauty, which I named "Talon":
 
 ## It's for sale!
 
-If you want to buy this PC, shoot me an email at mailto:artur@arturgalstyan.dev with an offer!
+If you want to buy this PC, shoot me an email at mailto:mail@arturgalstyan.dev with an offer!
